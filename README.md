@@ -69,3 +69,5 @@ Fifty new skills, organised in five themed groups of ten.
 - `/token-compression-check` - Token Compression Check: Checks a long prompt or document for waste and compresses it while keeping every fact, number, and instruction intact.
 - `/vibe-code-ship-check` - Vibe Code Ship Check: Runs a pre ship check on vibe coded software, covering tests, secrets, error handling, and what was never verified.
 - `/daily-skills-help-3` - Daily Skills Help 3: Lists every command in the 2026-12-12 fifty skill pack grouped by theme, with one line per skill, so the user can find the right skill fast.
+
+A Claude skill by Aryanmouli Cherupalli.
